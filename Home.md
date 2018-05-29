@@ -1,8 +1,2 @@
- |B|B|C
+Datum|1-1-2018|1-2-2018|1-3-2018
 -|-|-|-
-1|2|3|4
-
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
